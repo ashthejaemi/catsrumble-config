@@ -3,5 +3,10 @@
     "Dev": "2027-01-01 07:59Z",
     "QA": "2027-01-01 07:59Z",
     "Live": "2027-01-01 07:59Z"
+  },
+  "maintenance": {
+    "Dev": false,
+    "QA": false,
+    "Live": false
   }
 }
